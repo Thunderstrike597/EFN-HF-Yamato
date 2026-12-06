@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "efn:yamato_dmc4_in_sheath"
+  },
+  "addition": {
+    "item": "efn:hf_blade"
+  },
+  "result": {
+    "item": "efn_hf_yamato:hf_yamato"
+  }
+}

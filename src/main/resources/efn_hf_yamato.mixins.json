@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.kenji.efn_hf_yamato.mixins",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "efn_hf_yamato.refmap.json",
+  "mixins": [
+    "MixinLivingEntityPatchSound",
+    "AccessorAnimationEvent",
+    "AccessorInTimeEvent",
+    "MixinHfBladePassive",
+    "MixinMurasamaParry",
+    "MixinZansetsuSkill",
+    "MixinPlayerPatch"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
